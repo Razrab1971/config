@@ -1,0 +1,11 @@
+*~
+*.swp
+*.o
+*.pcm
+
+README.*
+
+.git
+.DS_Store
+
+exe
