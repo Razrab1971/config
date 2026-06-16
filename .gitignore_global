@@ -3,9 +3,32 @@
 *.o
 *.pcm
 
-README.*
+/* README.* */
 
 .git
 .DS_Store
+
+exe.dSYM/*
+
+# Модули Clang (PCM) и кэш
+*.pcm
+.clangd/
+compile_commands.json
+
+# Профилирование и покрытие
+*.profraw
+*.profdata
+*.gcda
+*.gcno
+*.lcov
+*.info
+
+# Артефакты систем сборки (CMake, Make и др.)
+build/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+
 
 exe
